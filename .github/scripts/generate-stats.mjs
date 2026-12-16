@@ -127,7 +127,7 @@ function tile(x, label, value, accent) {
     <g transform="translate(${x},0)">
       <rect width="286" height="120" rx="10" fill="#0b0f1a" stroke="${accent}" stroke-opacity="0.35"/>
       <text x="20" y="34" font-size="11" letter-spacing="2" fill="${accent}" opacity="0.85">${label}</text>
-      <text x="20" y="80" font-size="34" font-weight="800" fill="#eafcff" filter="url(#glow)">${value}</text>
+      <text x="20" y="80" font-size="34" font-weight="800" fill="#eafcff">${value}</text>
     </g>`;
 }
 
@@ -169,7 +169,7 @@ function renderSvg({ totalContributions, current, longest, totalStars, totalRepo
   <rect width="940" height="${totalHeight}" rx="14" fill="#05070d"/>
   <g transform="translate(20,20)">
     ${tile(0, "TOTAL CONTRIBUTIONS (365d)", totalContributions, "#00f7ff")}
-    ${tile(306, "CURRENT / LONGEST STREAK", `${current}d / ${longest}d`, "#00ff88")}
+    ${tile(306, "LONGEST STREAK", `${longest}d`, "#00ff88")}
     ${tile(612, "STARS EARNED", totalStars, "#ff2e9a")}
   </g>
   <g transform="translate(20,155)" font-size="11" letter-spacing="2" fill="#7fd9ff" opacity="0.8">

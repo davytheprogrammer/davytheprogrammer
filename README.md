@@ -1,74 +1,68 @@
-<img src="assets/hero.svg" width="100%" alt="Davis Ogega — Full-stack engineer: web, mobile and AI systems, based in Nairobi"/>
+<img src="assets/hero.svg" width="100%" alt="Davis Ogega — full-stack engineer: web, mobile, AI systems. Nairobi, Kenya."/>
 
-&nbsp;
+<br/>
 
-[![Location](https://img.shields.io/badge/Nairobi%2C_Kenya-05070D?style=flat-square&logo=googlemaps&logoColor=38BDF8)](https://github.com/davytheprogrammer)
-[![Focus](https://img.shields.io/badge/Focus-Next.js_15_%C2%B7_Agentic_Workflows-05070D?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/davytheprogrammer)
-[![Ships](https://img.shields.io/badge/Role-Full--Stack_%C2%B7_Mobile_%C2%B7_AI-05070D?style=flat-square&logoColor=818CF8)](https://ogegadavis.dev)
+[![Location](https://img.shields.io/badge/NAIROBI,_KENYA-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/davytheprogrammer)
+[![Focus](https://img.shields.io/badge/NEXT.JS_15_%C2%B7_AGENTIC_WORKFLOWS-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/davytheprogrammer)
+[![Portfolio](https://img.shields.io/badge/OGEGADAVIS.DEV-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ogegadavis.dev)
 
-## // about
+<img src="assets/headers/01.svg" width="100%" alt="01 · About"/>
 
 I design and ship full-stack products end to end — web, mobile, AI systems, and
-the infrastructure underneath — from the first commit to production. Currently
-focused on Next.js 15, agentic workflows, and edge deployment.
+the infrastructure underneath — from the first commit to production. No handoffs,
+no vaporware: if it ships, I built the whole path.
 
 ```ts
-const davis = new CodeArchitect();
+export class CodeArchitect {
+  readonly alias = "davytheprogrammer";
+  readonly mode = "production";
 
-await davis.ship({
-  stack: ["next.js", "flutter", "fastapi", "linux"],
-  env: "production",
-});
+  async ship(concept: ProductSpec): Promise<Deployment> {
+    const system = await this.architect(concept);
+    return this.deployToEdge(system, { latency: "as low as it gets" });
+  }
+}
+
+const davis = new CodeArchitect();
 // ready to ship
 ```
 
-## // selected builds
+<img src="assets/headers/02.svg" width="100%" alt="02 · Selected builds"/>
 
-| Project | What it does | Stack | |
-|---|---|---|---|
-| [**Rax AI**](https://rax.ai) | AI model & API platform — pre-trained models, custom training, real-time inference | AI APIs · Inference | [↗](https://rax.ai) |
-| [**AniWise**](https://raxcore.dev/projects/aniwise) | Animal care & farm management with real-time expertise, offline support and records | AI · Offline-first | [↗](https://raxcore.dev/projects/aniwise) |
-| [**HealthSync**](https://raxcore.dev/projects/healthsync) | Telemedicine — AI diagnostics, video consultations, prescriptions, health records | AI · Video · Records | [↗](https://raxcore.dev/projects/healthsync) |
-| [**SentiSafe**](https://raxcore.dev/projects/sentisafe) | Personal safety — SOS alerts, fake-call feature, wearable integration, AI threat detection | Mobile · Wearables · AI | [↗](https://raxcore.dev/projects/sentisafe) |
-| [**NeuralCommerce**](https://raxcore.dev/projects/neuralcommerce) | AI commerce — recommendations, dynamic pricing, fraud detection, behavior analytics | AI · Analytics | [↗](https://raxcore.dev/projects/neuralcommerce) |
-| [**Smart IoT Farm**](https://raxcore.dev/projects/smart-iot-farm-management) | Soil sensing, weather integration, automated irrigation and yield forecasting | IoT · Sensors · Forecasting | [↗](https://raxcore.dev/projects/smart-iot-farm-management) |
-| [**CyberAudit**](https://github.com/davytheprogrammer/web-vulnerability-scanner) | Educational web vulnerability scanner, recon engine and exploit-chain visualizer | FastAPI · Tauri | [↗](https://github.com/davytheprogrammer/web-vulnerability-scanner) |
-| [**Hotspot Manager**](https://github.com/davytheprogrammer/hotspot-manager) | Linux Wi-Fi hotspot control — GTK interface, system tray, hardware detection, CLI | Linux · GTK · CLI | [↗](https://github.com/davytheprogrammer/hotspot-manager) |
-| [**Flutter Starter**](https://github.com/davytheprogrammer/flutter-modern-template) | Reusable Material 3 foundation for polished cross-platform Flutter apps | Flutter · Material 3 | [↗](https://github.com/davytheprogrammer/flutter-modern-template) |
+<table>
+  <tr>
+    <td width="33.3%"><a href="https://rax.ai"><img src="assets/projects/rax-ai.svg" width="100%" alt="Rax AI — AI model and API platform"/></a></td>
+    <td width="33.3%"><a href="https://raxcore.dev/projects/aniwise"><img src="assets/projects/aniwise.svg" width="100%" alt="AniWise — AI animal care and farm management"/></a></td>
+    <td width="33.3%"><a href="https://raxcore.dev/projects/healthsync"><img src="assets/projects/healthsync.svg" width="100%" alt="HealthSync — telemedicine platform"/></a></td>
+  </tr>
+  <tr>
+    <td width="33.3%"><a href="https://raxcore.dev/projects/sentisafe"><img src="assets/projects/sentisafe.svg" width="100%" alt="SentiSafe — personal safety app with SOS alerts"/></a></td>
+    <td width="33.3%"><a href="https://raxcore.dev/projects/neuralcommerce"><img src="assets/projects/neuralcommerce.svg" width="100%" alt="NeuralCommerce — AI commerce platform"/></a></td>
+    <td width="33.3%"><a href="https://raxcore.dev/projects/smart-iot-farm-management"><img src="assets/projects/smart-iot-farm.svg" width="100%" alt="Smart IoT Farm — agricultural monitoring and control"/></a></td>
+  </tr>
+  <tr>
+    <td width="33.3%"><a href="https://github.com/davytheprogrammer/web-vulnerability-scanner"><img src="assets/projects/cyberaudit.svg" width="100%" alt="CyberAudit — web vulnerability scanner"/></a></td>
+    <td width="33.3%"><a href="https://github.com/davytheprogrammer/hotspot-manager"><img src="assets/projects/hotspot-manager.svg" width="100%" alt="Hotspot Manager — Linux Wi-Fi hotspot control"/></a></td>
+    <td width="33.3%"><a href="https://github.com/davytheprogrammer/flutter-modern-template"><img src="assets/projects/flutter-starter.svg" width="100%" alt="Flutter Starter — Material 3 foundation"/></a></td>
+  </tr>
+</table>
 
-## // stack
+<img src="assets/headers/03.svg" width="100%" alt="03 · Stack"/>
 
-**Frontend**&nbsp;
-![Next.js](https://img.shields.io/badge/Next.js-05070D?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-05070D?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-05070D?style=flat-square&logo=typescript&logoColor=3178C6)
+<img src="assets/stack.svg" width="100%" alt="Stack: Next.js, React, TypeScript, Flutter, Dart, Python, FastAPI, Linux, AWS, Tauri"/>
 
-**Mobile**&nbsp;
-![Flutter](https://img.shields.io/badge/Flutter-05070D?style=flat-square&logo=flutter&logoColor=02569B)
-![Dart](https://img.shields.io/badge/Dart-05070D?style=flat-square&logo=dart&logoColor=0175C2)
+<img src="assets/headers/04.svg" width="100%" alt="04 · GitHub pulse"/>
 
-**Backend & Systems**&nbsp;
-![Python](https://img.shields.io/badge/Python-05070D?style=flat-square&logo=python&logoColor=3776AB)
-![FastAPI](https://img.shields.io/badge/FastAPI-05070D?style=flat-square&logo=fastapi&logoColor=009688)
-![Linux](https://img.shields.io/badge/Linux-05070D?style=flat-square&logo=linux&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-05070D?style=flat-square&logo=amazonaws&logoColor=FF9900)
+<img src="https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/stats.svg" width="100%" alt="Live GitHub stats: contributions, longest streak, stars earned, top languages"/>
 
-## // github pulse
+<img src="assets/headers/05.svg" width="100%" alt="05 · Trajectory"/>
 
-![GitHub stats](https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/stats.svg)
+<img src="assets/trajectory.svg" width="100%" alt="Trajectory: now Next.js and agentic workflows; building AI platforms; next autonomous systems"/>
 
-## // trajectory
+<img src="assets/headers/06.svg" width="100%" alt="06 · Contact"/>
 
-| Horizon | Vector |
-|---|---|
-| **Now** | Next.js 15 + React 19 · agentic workflows · edge deployment |
-| **Building** | AI platforms and products — inference APIs, applied AI for health, agriculture and commerce |
-| **Next** | Autonomous systems · distributed full-stack apps · ML-backed products |
-
-## // contact
-
-[![GitHub](https://img.shields.io/badge/GitHub-davytheprogrammer-05070D?style=flat-square&logo=github&logoColor=white)](https://github.com/davytheprogrammer)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davis_Ogega-05070D?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://ke.linkedin.com/in/davis-ogega-machin)
-[![X](https://img.shields.io/badge/X-@official_ogega-05070D?style=flat-square&logo=x&logoColor=white)](https://x.com/official_ogega)
-[![Instagram](https://img.shields.io/badge/Instagram-@ogedavis254-05070D?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/ogedavis254)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ogegadavis.dev-05070D?style=flat-square&logo=googlechrome&logoColor=38BDF8)](https://ogegadavis.dev)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davytheprogrammer)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://ke.linkedin.com/in/davis-ogega-machin)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/official_ogega)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ogedavis254)
+[![Hugging Face](https://img.shields.io/badge/HUGGINGFACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ogegadavis254)
