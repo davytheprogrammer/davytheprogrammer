@@ -1,144 +1,74 @@
-<div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Davis Ogega — Full-Stack Systems Builder"/>
-</div>
+<img src="assets/hero.svg" width="100%" alt="Davis Ogega — Full-stack engineer: web, mobile and AI systems, based in Nairobi"/>
 
-<br/>
+&nbsp;
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+across+web%2C+mobile%2C+AI+and+infrastructure;Designing+systems+from+the+first+commit+to+production;Current+focus%3A+Next.js+15%2C+Flutter+%26+Agentic+Systems" alt="tagline"/>
-</div>
+[![Location](https://img.shields.io/badge/Nairobi%2C_Kenya-05070D?style=flat-square&logo=googlemaps&logoColor=38BDF8)](https://github.com/davytheprogrammer)
+[![Focus](https://img.shields.io/badge/Focus-Next.js_15_%C2%B7_Agentic_Workflows-05070D?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/davytheprogrammer)
+[![Ships](https://img.shields.io/badge/Role-Full--Stack_%C2%B7_Mobile_%C2%B7_AI-05070D?style=flat-square&logoColor=818CF8)](https://ogegadavis.dev)
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=davytheprogrammer&label=PROFILE+VIEWS&color=38bdf8&style=for-the-badge&labelColor=090d18" alt="Profile views" />
-</div>
+## // about
 
-<br/>
+I design and ship full-stack products end to end — web, mobile, AI systems, and
+the infrastructure underneath — from the first commit to production. Currently
+focused on Next.js 15, agentic workflows, and edge deployment.
 
-<div align="center">
-  <a href="https://github.com/davytheprogrammer"><img src="assets/badge-github.svg" height="48" alt="GitHub"/></a>
-  <a href="https://ke.linkedin.com/in/davis-ogega-machin"><img src="assets/badge-linkedin.svg" height="48" alt="LinkedIn"/></a>
-  <a href="https://x.com/official_ogega"><img src="assets/badge-x.svg" height="48" alt="X / Twitter"/></a>
-  <a href="https://www.instagram.com/ogedavis254"><img src="assets/badge-instagram.svg" height="48" alt="Instagram"/></a>
-  <a href="https://ogegadavis.dev"><img src="assets/badge-portfolio.svg" height="48" alt="Portfolio"/></a>
-  <a href="https://davytheprogrammer.github.io/davytheprogrammer/"><img src="assets/badge-3d.svg" height="48" alt="3D Spatial World"/></a>
-</div>
+```ts
+const davis = new CodeArchitect();
 
-<br/><br/>
+await davis.ship({
+  stack: ["next.js", "flutter", "fastapi", "linux"],
+  env: "production",
+});
+// ready to ship
+```
 
-<div align="center">
-  <img src="assets/title-technology-dna.svg" width="100%" alt="01 · Technology DNA"/>
-</div>
-<br/>
-<div align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="Technology stack"/>
-</div>
+## // selected builds
 
-<br/><br/>
+| Project | What it does | Stack | |
+|---|---|---|---|
+| [**Rax AI**](https://rax.ai) | AI model & API platform — pre-trained models, custom training, real-time inference | AI APIs · Inference | [↗](https://rax.ai) |
+| [**AniWise**](https://raxcore.dev/projects/aniwise) | Animal care & farm management with real-time expertise, offline support and records | AI · Offline-first | [↗](https://raxcore.dev/projects/aniwise) |
+| [**HealthSync**](https://raxcore.dev/projects/healthsync) | Telemedicine — AI diagnostics, video consultations, prescriptions, health records | AI · Video · Records | [↗](https://raxcore.dev/projects/healthsync) |
+| [**SentiSafe**](https://raxcore.dev/projects/sentisafe) | Personal safety — SOS alerts, fake-call feature, wearable integration, AI threat detection | Mobile · Wearables · AI | [↗](https://raxcore.dev/projects/sentisafe) |
+| [**NeuralCommerce**](https://raxcore.dev/projects/neuralcommerce) | AI commerce — recommendations, dynamic pricing, fraud detection, behavior analytics | AI · Analytics | [↗](https://raxcore.dev/projects/neuralcommerce) |
+| [**Smart IoT Farm**](https://raxcore.dev/projects/smart-iot-farm-management) | Soil sensing, weather integration, automated irrigation and yield forecasting | IoT · Sensors · Forecasting | [↗](https://raxcore.dev/projects/smart-iot-farm-management) |
+| [**CyberAudit**](https://github.com/davytheprogrammer/web-vulnerability-scanner) | Educational web vulnerability scanner, recon engine and exploit-chain visualizer | FastAPI · Tauri | [↗](https://github.com/davytheprogrammer/web-vulnerability-scanner) |
+| [**Hotspot Manager**](https://github.com/davytheprogrammer/hotspot-manager) | Linux Wi-Fi hotspot control — GTK interface, system tray, hardware detection, CLI | Linux · GTK · CLI | [↗](https://github.com/davytheprogrammer/hotspot-manager) |
+| [**Flutter Starter**](https://github.com/davytheprogrammer/flutter-modern-template) | Reusable Material 3 foundation for polished cross-platform Flutter apps | Flutter · Material 3 | [↗](https://github.com/davytheprogrammer/flutter-modern-template) |
 
-<div align="center">
-  <img src="assets/title-featured-builds.svg" width="100%" alt="02 · Selected Builds"/>
-</div>
-<br/>
+## // stack
 
-<table>
-  <tbody>
-    <tr>
-      <td width="33.3%" valign="top">
-        <p><strong><code>01 · CYBERAUDIT</code></strong><br/><sub>SECURITY LAB · FASTAPI + TAURI</sub></p>
-        <p>Educational vulnerability scanner with a visual exploit-chain simulator.</p>
-        <a href="https://github.com/davytheprogrammer/web-vulnerability-scanner">↗ Inspect Source</a>
-      </td>
-      <td width="33.3%" valign="top">
-        <p><strong><code>02 · HOTSPOT MANAGER</code></strong><br/><sub>LINUX SYSTEMS · GTK + CLI</sub></p>
-        <p>Linux hotspot control with a desktop interface, system tray, and hardware detection.</p>
-        <a href="https://github.com/davytheprogrammer/hotspot-manager">↗ Inspect Source</a>
-      </td>
-      <td width="33.3%" valign="top">
-        <p><strong><code>03 · FLUTTER STARTER</code></strong><br/><sub>CROSS-PLATFORM · MATERIAL 3</sub></p>
-        <p>A reusable Flutter foundation for building polished apps across platforms.</p>
-        <a href="https://github.com/davytheprogrammer/flutter-modern-template">↗ Inspect Source</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+**Frontend**&nbsp;
+![Next.js](https://img.shields.io/badge/Next.js-05070D?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-05070D?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-05070D?style=flat-square&logo=typescript&logoColor=3178C6)
 
-<br/>
+**Mobile**&nbsp;
+![Flutter](https://img.shields.io/badge/Flutter-05070D?style=flat-square&logo=flutter&logoColor=02569B)
+![Dart](https://img.shields.io/badge/Dart-05070D?style=flat-square&logo=dart&logoColor=0175C2)
 
-<div align="center">
-  <a href="https://davytheprogrammer.github.io/davytheprogrammer/"><img src="assets/badge-3d.svg" height="50" alt="Launch 3D Spatial World"/></a>
-</div>
+**Backend & Systems**&nbsp;
+![Python](https://img.shields.io/badge/Python-05070D?style=flat-square&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-05070D?style=flat-square&logo=fastapi&logoColor=009688)
+![Linux](https://img.shields.io/badge/Linux-05070D?style=flat-square&logo=linux&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-05070D?style=flat-square&logo=amazonaws&logoColor=FF9900)
 
-<br/><br/>
+## // github pulse
 
-<div align="center">
-  <img src="assets/title-github-pulse.svg" width="100%" alt="03 · GitHub Pulse"/>
-</div>
-<br/>
-<div align="center">
+![GitHub stats](https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/stats.svg)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=davytheprogrammer&theme=react-dark&hide_border=true&bg_color=06080f&color=38BDF8&line=818CF8&point=F8FAFC&area=true&area_color=38BDF8" width="100%" alt="Contribution graph"/>
+## // trajectory
 
-<br/><br/>
+| Horizon | Vector |
+|---|---|
+| **Now** | Next.js 15 + React 19 · agentic workflows · edge deployment |
+| **Building** | AI platforms and products — inference APIs, applied AI for health, agriculture and commerce |
+| **Next** | Autonomous systems · distributed full-stack apps · ML-backed products |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/snake.svg" width="100%"/>
-</picture>
+## // contact
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/stats.svg" width="100%" alt="Live GitHub stats"/>
-
-</div>
-
-<br/><br/>
-
-<div align="center">
-  <img src="assets/title-code-signature.svg" width="100%" alt="04 · Code Signature"/>
-</div>
-<br/>
-<div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Code signature"/>
-</div>
-
-<br/><br/>
-
-<div align="center">
-  <img src="assets/title-system-status.svg" width="100%" alt="05 · System Status"/>
-</div>
-<br/>
-<div align="center">
-  <img src="assets/status-panel.svg" width="100%" alt="Active deployment status"/>
-</div>
-
-<br/><br/>
-
-<div align="center">
-  <img src="assets/title-trajectory.svg" width="100%" alt="06 · Trajectory"/>
-</div>
-<br/>
-<div align="center">
-  <img src="assets/roadmap.svg" width="100%" alt="Development trajectory"/>
-</div>
-
-<br/><br/>
-
-<div align="center">
-  <img src="assets/title-signal-contact.svg" width="100%" alt="07 · Signal & Channels"/>
-</div>
-<br/>
-<div align="center">
-
-<a href="https://github.com/davytheprogrammer"><img src="assets/badge-github.svg" height="48" alt="GitHub"/></a>
-<a href="https://ke.linkedin.com/in/davis-ogega-machin"><img src="assets/badge-linkedin.svg" height="48" alt="LinkedIn"/></a>
-<a href="https://x.com/official_ogega"><img src="assets/badge-x.svg" height="48" alt="X / Twitter"/></a>
-<a href="https://www.instagram.com/ogedavis254"><img src="assets/badge-instagram.svg" height="48" alt="Instagram"/></a>
-<a href="https://ogegadavis.dev"><img src="assets/badge-portfolio.svg" height="48" alt="Portfolio"/></a>
-<a href="https://davytheprogrammer.github.io/davytheprogrammer/"><img src="assets/badge-3d.svg" height="48" alt="3D Spatial World"/></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06080f,50:1e1b4b,100:0c4a6e&height=90&section=footer&text=CODE%20IS%20ART&fontColor=e2e8f0&fontSize=24&fontAlignY=75&animation=fadeIn" width="100%" alt="Footer"/>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-davytheprogrammer-05070D?style=flat-square&logo=github&logoColor=white)](https://github.com/davytheprogrammer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davis_Ogega-05070D?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://ke.linkedin.com/in/davis-ogega-machin)
+[![X](https://img.shields.io/badge/X-@official_ogega-05070D?style=flat-square&logo=x&logoColor=white)](https://x.com/official_ogega)
+[![Instagram](https://img.shields.io/badge/Instagram-@ogedavis254-05070D?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/ogedavis254)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ogegadavis.dev-05070D?style=flat-square&logo=googlechrome&logoColor=38BDF8)](https://ogegadavis.dev)
