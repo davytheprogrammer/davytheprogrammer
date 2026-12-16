@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Davis Ogega — full-stack engineer: web, mobile, AI systems. Nairobi, Kenya."/>
+<img src="assets/hero-v3.svg" width="100%" alt="Davis Ogega — full-stack engineer: web, mobile, AI systems. Nairobi, Kenya."/>
 
 <br/>
 
@@ -53,7 +53,7 @@ const davis = new CodeArchitect();
 
 <img src="assets/headers/04.svg" width="100%" alt="04 · GitHub pulse"/>
 
-<img src="https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/stats.svg" width="100%" alt="Live GitHub stats: contributions, longest streak, stars earned, top languages"/>
+<img src="https://raw.githubusercontent.com/davytheprogrammer/davytheprogrammer/output/stats.svg?v=3" width="100%" alt="Live GitHub stats: contributions, longest streak, stars earned, top languages"/>
 
 <img src="assets/headers/05.svg" width="100%" alt="05 · Trajectory"/>
 

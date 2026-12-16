@@ -48,7 +48,7 @@ hero = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" width=
 <text x="84" y="562" font-family="{MONO}" font-size="18" letter-spacing="4" fill="{MUTED}">WEB · MOBILE · AI · INFRASTRUCTURE</text>
 <line x1="84" y1="580" x2="1516" y2="580" stroke="{CYAN}" stroke-opacity=".22"/><rect x="84" y="578" width="110" height="4" fill="{CYAN}"/>
 </svg>"""
-save(A / "hero.svg", hero)
+save(A / "hero-v3.svg", hero)
 
 # ---------------------------------------------------------------- section headers
 HEADERS = [("01", "ABOUT"), ("02", "SELECTED BUILDS"), ("03", "STACK"), ("04", "GITHUB PULSE"), ("05", "TRAJECTORY"), ("06", "CONTACT")]
