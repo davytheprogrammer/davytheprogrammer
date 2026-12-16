@@ -1,62 +1,103 @@
-<svg viewBox="0 0 1160 342" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+<svg viewBox="0 0 1160 256" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="textGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="0.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06080F"/>
+      <stop offset="100%" stop-color="#090D18"/>
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+    </linearGradient>
+    <radialGradient id="orbLeft" cx="12%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbRight" cx="88%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
     <style><![CDATA[
-      .dot-live { animation: pulseLive 1.6s ease-in-out infinite; }
-      @keyframes pulseLive { 0%,100% { opacity: 1; r: 4; } 50% { opacity: .4; r: 5; } }
-      .dot { animation: pulseIdle 3.4s ease-in-out infinite; }
-      @keyframes pulseIdle { 0%,100% { opacity: .9; } 50% { opacity: .45; } }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace; }
+      .dot-live { animation: pulseLive 2s ease-in-out infinite; }
+      @keyframes pulseLive { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
     ]]></style>
   </defs>
-  <rect width="1160" height="342" rx="14" fill="#05070d" stroke="#161e2e"/>
-  
-  <g transform="translate(0,24)">
-    <circle class="dot" cx="28" cy="21" r="4" fill="#00f7ff" filter="url(#glow)" style="animation-delay:0.00s"/>
-    <text x="44" y="26" font-size="12.5" letter-spacing="2" fill="#7fd9ff" opacity="0.85">CURRENT FOCUS</text>
-    <text x="1136" y="26" font-size="13.5" letter-spacing="1.5" font-weight="700" fill="#eafcff" text-anchor="end" filter="url(#textGlow)">NEXT.JS 15 + REACT 19</text>
-    <line x1="24" y1="42" x2="1136" y2="42" stroke="#1c2436" stroke-width="1"/>
+
+  <rect x="0.5" y="0.5" width="1159" height="255" rx="20" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect width="1160" height="256" rx="20" fill="url(#orbLeft)"/>
+  <rect width="1160" height="256" rx="20" fill="url(#orbRight)"/>
+  <line x1="24" y1="1" x2="1136" y2="1" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Row 1: 4 Bento Telemetry Cards (width=262, gap=18, startX=28) -->
+  <g transform="translate(28, 24)">
+    <rect width="262" height="96" rx="14" fill="#0B101D" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect width="262" height="96" rx="14" fill="url(#cardGlass)"/>
+    <line x1="16" y1="0.5" x2="246" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="22" cy="24" r="3.5" fill="#38BDF8"/>
+    <text x="34" y="28" class="mono" font-size="10.5" letter-spacing="1.6" fill="#94A3B8">CURRENT FOCUS</text>
+    <text x="20" y="62" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Next.js 15 + React 19</text>
+    <text x="20" y="81" class="mono" font-size="10.5" fill="#64748B">App Router · RSC</text>
   </g>
-  <g transform="translate(0,66)">
-    <circle class="dot" cx="28" cy="21" r="4" fill="#00f7ff" filter="url(#glow)" style="animation-delay:0.15s"/>
-    <text x="44" y="26" font-size="12.5" letter-spacing="2" fill="#7fd9ff" opacity="0.85">ARCHITECTURE</text>
-    <text x="1136" y="26" font-size="13.5" letter-spacing="1.5" font-weight="700" fill="#eafcff" text-anchor="end" filter="url(#textGlow)">APP ROUTER + RSC</text>
-    <line x1="24" y1="42" x2="1136" y2="42" stroke="#1c2436" stroke-width="1"/>
+
+  <g transform="translate(308, 24)">
+    <rect width="262" height="96" rx="14" fill="#0B101D" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect width="262" height="96" rx="14" fill="url(#cardGlass)"/>
+    <line x1="16" y1="0.5" x2="246" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="22" cy="24" r="3.5" fill="#A78BFA"/>
+    <text x="34" y="28" class="mono" font-size="10.5" letter-spacing="1.6" fill="#94A3B8">AI AUGMENTATION</text>
+    <text x="20" y="62" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Agentic Workflows</text>
+    <text x="20" y="81" class="mono" font-size="10.5" fill="#64748B">Claude Code · Tooling</text>
   </g>
-  <g transform="translate(0,108)">
-    <circle class="dot" cx="28" cy="21" r="4" fill="#00ff88" filter="url(#glow)" style="animation-delay:0.30s"/>
-    <text x="44" y="26" font-size="12.5" letter-spacing="2" fill="#7fd9ff" opacity="0.85">SPEED</text>
-    <text x="1136" y="26" font-size="13.5" letter-spacing="1.5" font-weight="700" fill="#eafcff" text-anchor="end" filter="url(#textGlow)">LUDICROUS MODE</text>
-    <line x1="24" y1="42" x2="1136" y2="42" stroke="#1c2436" stroke-width="1"/>
+
+  <g transform="translate(588, 24)">
+    <rect width="262" height="96" rx="14" fill="#0B101D" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect width="262" height="96" rx="14" fill="url(#cardGlass)"/>
+    <line x1="16" y1="0.5" x2="246" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="22" cy="24" r="3.5" fill="#60A5FA"/>
+    <text x="34" y="28" class="mono" font-size="10.5" letter-spacing="1.6" fill="#94A3B8">DEPLOY TARGET</text>
+    <text x="20" y="62" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Vercel Edge Network</text>
+    <text x="20" y="81" class="mono" font-size="10.5" fill="#64748B">Global CDN · Serverless</text>
   </g>
-  <g transform="translate(0,150)">
-    <circle class="dot" cx="28" cy="21" r="4" fill="#ff2e9a" filter="url(#glow)" style="animation-delay:0.45s"/>
-    <text x="44" y="26" font-size="12.5" letter-spacing="2" fill="#7fd9ff" opacity="0.85">AI AUGMENTATION</text>
-    <text x="1136" y="26" font-size="13.5" letter-spacing="1.5" font-weight="700" fill="#eafcff" text-anchor="end" filter="url(#textGlow)">CLAUDE CODE</text>
-    <line x1="24" y1="42" x2="1136" y2="42" stroke="#1c2436" stroke-width="1"/>
+
+  <g transform="translate(868, 24)">
+    <rect width="264" height="96" rx="14" fill="#0B101D" stroke="#34D399" stroke-opacity="0.28"/>
+    <rect width="264" height="96" rx="14" fill="url(#cardGlass)"/>
+    <line x1="16" y1="0.5" x2="248" y2="0.5" stroke="#34D399" stroke-opacity="0.35"/>
+    <circle class="dot-live" cx="22" cy="24" r="4" fill="#34D399"/>
+    <text x="34" y="28" class="mono" font-size="10.5" letter-spacing="1.6" fill="#6EE7B7">SYSTEM STATUS</text>
+    <text x="20" y="62" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Shipping Production</text>
+    <text x="20" y="81" class="mono" font-size="10.5" fill="#34D399">● ALL SYSTEMS NOMINAL</text>
   </g>
-  <g transform="translate(0,192)">
-    <circle class="dot" cx="28" cy="21" r="4" fill="#7b2fff" filter="url(#glow)" style="animation-delay:0.60s"/>
-    <text x="44" y="26" font-size="12.5" letter-spacing="2" fill="#7fd9ff" opacity="0.85">DEPLOY TARGET</text>
-    <text x="1136" y="26" font-size="13.5" letter-spacing="1.5" font-weight="700" fill="#eafcff" text-anchor="end" filter="url(#textGlow)">VERCEL EDGE</text>
-    <line x1="24" y1="42" x2="1136" y2="42" stroke="#1c2436" stroke-width="1"/>
+
+  <!-- Row 2: 3 Wider Telemetry Cards (width=356, gap=18, startX=28) -->
+  <g transform="translate(28, 136)">
+    <rect width="356" height="96" rx="14" fill="#0B101D" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect width="356" height="96" rx="14" fill="url(#cardGlass)"/>
+    <line x1="16" y1="0.5" x2="340" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="22" cy="24" r="3.5" fill="#38BDF8"/>
+    <text x="34" y="28" class="mono" font-size="10.5" letter-spacing="1.6" fill="#94A3B8">MOBILE RUNTIME</text>
+    <text x="20" y="62" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Flutter + Material 3</text>
+    <text x="20" y="81" class="mono" font-size="10.5" fill="#64748B">Cross-Platform · 60/120fps</text>
   </g>
-  <g transform="translate(0,234)">
-    <circle class="dot-live" cx="28" cy="21" r="4" fill="#00ff88" filter="url(#glow)" style="animation-delay:0.75s"/>
-    <text x="44" y="26" font-size="12.5" letter-spacing="2" fill="#7fd9ff" opacity="0.85">3D COMMAND CENTER</text>
-    <text x="1136" y="26" font-size="13.5" letter-spacing="1.5" font-weight="700" fill="#eafcff" text-anchor="end" filter="url(#textGlow)">ONLINE</text>
-    <line x1="24" y1="42" x2="1136" y2="42" stroke="#1c2436" stroke-width="1"/>
+
+  <g transform="translate(402, 136)">
+    <rect width="356" height="96" rx="14" fill="#0B101D" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect width="356" height="96" rx="14" fill="url(#cardGlass)"/>
+    <line x1="16" y1="0.5" x2="340" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="22" cy="24" r="3.5" fill="#818CF8"/>
+    <text x="34" y="28" class="mono" font-size="10.5" letter-spacing="1.6" fill="#94A3B8">EXECUTION VELOCITY</text>
+    <text x="20" y="62" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">High-Cadence Delivery</text>
+    <text x="20" y="81" class="mono" font-size="10.5" fill="#64748B">Idea → Architecture → Prod</text>
   </g>
-  <g transform="translate(0,276)">
-    <circle class="dot-live" cx="28" cy="21" r="4" fill="#00ff88" filter="url(#glow)" style="animation-delay:0.90s"/>
-    <text x="44" y="26" font-size="12.5" letter-spacing="2" fill="#7fd9ff" opacity="0.85">STATUS</text>
-    <text x="1136" y="26" font-size="13.5" letter-spacing="1.5" font-weight="700" fill="#eafcff" text-anchor="end" filter="url(#textGlow)">SHIPPING CODE</text>
-    
+
+  <g transform="translate(776, 136)">
+    <rect width="356" height="96" rx="14" fill="#0B101D" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect width="356" height="96" rx="14" fill="url(#cardGlass)"/>
+    <line x1="16" y1="0.5" x2="340" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle class="dot-live" cx="22" cy="24" r="3.5" fill="#34D399"/>
+    <text x="34" y="28" class="mono" font-size="10.5" letter-spacing="1.6" fill="#94A3B8">3D COMMAND CENTER</text>
+    <text x="20" y="62" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">WebGL Spatial World</text>
+    <text x="20" y="81" class="mono" font-size="10.5" fill="#38BDF8">ONLINE · GITHUB PAGES</text>
   </g>
 </svg>
