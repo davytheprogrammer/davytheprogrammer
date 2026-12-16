@@ -62,16 +62,18 @@ for num, title in HEADERS:
 
 # ---------------------------------------------------------------- project cards
 PROJECTS = [
-    ("rax-ai", "RAX AI", "AI PLATFORM", ["AI model &amp; API platform —", "inference, training, scale."], "RAX.AI · INFERENCE API", CYAN, VIOLET),
-    ("aniwise", "ANIWISE", "AGRITECH AI", ["Animal care &amp; farm mgmt —", "expertise, offline-first."], "AI · OFFLINE-FIRST", GREEN, CYAN),
-    ("healthsync", "HEALTHSYNC", "TELEMEDICINE", ["AI diagnostics, video consults,", "records &amp; prescriptions."], "AI · VIDEO · RECORDS", GREEN, VIOLET),
-    ("sentisafe", "SENTISAFE", "SAFETY APP", ["SOS alerts, fake-call,", "wearable + AI threat detect."], "MOBILE · WEARABLES · AI", "#F472B6", CYAN),
-    ("neuralcommerce", "NEURAL COMMERCE", "AI COMMERCE", ["Recommendations, dynamic", "pricing, fraud detection."], "AI · ANALYTICS", VIOLET, CYAN),
-    ("smart-iot-farm", "SMART IOT FARM", "AGRITECH IOT", ["Soil sensors, automated", "irrigation, yield forecasts."], "IOT · SENSORS · FORECAST", GREEN, CYAN),
+    ("rax-ai", "RAX AI", "AI PLATFORM", ["AI model &amp; API platform —", "inference, training, scale."], "AI.RAXCORE.DEV · INFERENCE API", CYAN, VIOLET),
+    ("aniwise", "ANIWISE", "AGRITECH AI", ["Animal care &amp; farm mgmt —", "expertise, offline-first."], "ANIWISE.ORG · OFFLINE-FIRST", GREEN, CYAN),
+    ("exam-proctor", "EXAM PROCTOR", "EDTECH AI", ["Remote exam proctoring —", "AI integrity monitoring."], "EXAMPROCTOR.APP · AI", VIOLET, GREEN),
     ("cyberaudit", "CYBERAUDIT", "SECURITY R&amp;D", ["Vuln scanner, recon engine,", "exploit kill-chain visualizer."], "FASTAPI · TAURI", "#F472B6", VIOLET),
     ("hotspot-manager", "HOTSPOT MANAGER", "LINUX DESKTOP", ["Wi-Fi hotspot control — GTK,", "system tray, CLI, detection."], "LINUX · GTK · CLI", CYAN, GREEN),
     ("flutter-starter", "FLUTTER STARTER", "OPEN SOURCE", ["Material 3 foundation for", "polished cross-platform apps."], "FLUTTER · MATERIAL 3", CYAN, VIOLET),
 ]
+# prune cards for removed projects (keep assets/ == generator truth)
+_keep = {slug + ".svg" for slug, *_ in PROJECTS}
+for _f in (A / "projects").glob("*.svg"):
+    if _f.name not in _keep:
+        _f.unlink()
 for slug, name, tag, lines, stack, c1, c2 in PROJECTS:
     initials = "".join(w[0] for w in name.split() if w[0].isalpha())[:2].upper()
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" role="img" aria-label="{name} — {tag}">
@@ -114,7 +116,7 @@ save(A / "stack.svg", f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1
 
 # ---------------------------------------------------------------- trajectory
 NODES = [("NOW", "Next.js 15 · React 19", "Agentic workflows, edge deployment", CYAN),
-         ("BUILDING", "AI platforms &amp; products", "Inference APIs · health, agriculture, commerce", VIOLET),
+         ("BUILDING", "AI platforms &amp; products", "Inference APIs · agritech, education, security", VIOLET),
          ("NEXT", "Autonomous systems", "Distributed apps · ML-backed products", GREEN)]
 nodes = ""
 for i, (label, head, sub, color) in enumerate(NODES):

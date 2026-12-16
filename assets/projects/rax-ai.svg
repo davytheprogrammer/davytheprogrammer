@@ -11,6 +11,6 @@
 <text x="48" y="238" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#B9C6E4">AI model &amp; API platform —</text>
 <text x="48" y="280" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#B9C6E4">inference, training, scale.</text>
 <line x1="48" y1="332" x2="832" y2="332" stroke="#38BDF8" stroke-opacity=".35"/>
-<text x="48" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" letter-spacing="2" fill="#8B98B8">RAX.AI · INFERENCE API</text>
+<text x="48" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" letter-spacing="2" fill="#8B98B8">AI.RAXCORE.DEV · INFERENCE API</text>
 <text x="832" y="382" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#38BDF8">&#8599;</text>
 </svg>

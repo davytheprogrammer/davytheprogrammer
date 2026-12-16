@@ -31,14 +31,9 @@ const davis = new CodeArchitect();
 
 <table>
   <tr>
-    <td width="33.3%"><a href="https://rax.ai"><img src="assets/projects/rax-ai.svg" width="100%" alt="Rax AI — AI model and API platform"/></a></td>
-    <td width="33.3%"><a href="https://raxcore.dev/projects/aniwise"><img src="assets/projects/aniwise.svg" width="100%" alt="AniWise — AI animal care and farm management"/></a></td>
-    <td width="33.3%"><a href="https://raxcore.dev/projects/healthsync"><img src="assets/projects/healthsync.svg" width="100%" alt="HealthSync — telemedicine platform"/></a></td>
-  </tr>
-  <tr>
-    <td width="33.3%"><a href="https://raxcore.dev/projects/sentisafe"><img src="assets/projects/sentisafe.svg" width="100%" alt="SentiSafe — personal safety app with SOS alerts"/></a></td>
-    <td width="33.3%"><a href="https://raxcore.dev/projects/neuralcommerce"><img src="assets/projects/neuralcommerce.svg" width="100%" alt="NeuralCommerce — AI commerce platform"/></a></td>
-    <td width="33.3%"><a href="https://raxcore.dev/projects/smart-iot-farm-management"><img src="assets/projects/smart-iot-farm.svg" width="100%" alt="Smart IoT Farm — agricultural monitoring and control"/></a></td>
+    <td width="33.3%"><a href="https://ai.raxcore.dev"><img src="assets/projects/rax-ai.svg" width="100%" alt="Rax AI — AI model and API platform at ai.raxcore.dev"/></a></td>
+    <td width="33.3%"><a href="https://aniwise.org"><img src="assets/projects/aniwise.svg" width="100%" alt="AniWise — AI animal care and farm management at aniwise.org"/></a></td>
+    <td width="33.3%"><a href="https://www.examproctor.app/"><img src="assets/projects/exam-proctor.svg" width="100%" alt="Exam Proctor — AI-powered remote exam proctoring"/></a></td>
   </tr>
   <tr>
     <td width="33.3%"><a href="https://github.com/davytheprogrammer/web-vulnerability-scanner"><img src="assets/projects/cyberaudit.svg" width="100%" alt="CyberAudit — web vulnerability scanner"/></a></td>
@@ -57,7 +52,7 @@ const davis = new CodeArchitect();
 
 <img src="assets/headers/05.svg" width="100%" alt="05 · Trajectory"/>
 
-<img src="assets/trajectory.svg" width="100%" alt="Trajectory: now Next.js and agentic workflows; building AI platforms; next autonomous systems"/>
+<img src="assets/trajectory.svg" width="100%" alt="Trajectory: now Next.js and agentic workflows; building AI platforms for agritech, education and security; next autonomous systems"/>
 
 <img src="assets/headers/06.svg" width="100%" alt="06 · Contact"/>
 
